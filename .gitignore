@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Models / weights (downloaded via scripts/download_models.sh)
+models/*.task
+models/*.pt
+models/*.pth
+*.safetensors
+
+# Data (the source videos live outside the repo)
+egodata/
+*.mp4
+!assets/**/*.mp4
+
+# Pipeline outputs (large); small curated samples may be force-added
+outputs/
+outputs_screencast/
+runs/
+scratch_frames/
+dist/
+*.zip
+
+# OS
+.DS_Store
+
+MUJOCO_LOG.TXT
+
+# Report fonts (SimSun/SimHei; download or drop simfang.ttf here)
+report/fonts/
+
+# LaTeX intermediates (report.pdf is the raw build; ZhuKeyu.pdf is the deliverable)
+report/*.aux
+report/*.log
+report/*.out
+report/report.pdf

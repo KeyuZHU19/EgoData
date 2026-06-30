@@ -1,0 +1,21 @@
+# Core pipeline (segmentation, hand tracking, geometry, visualization).
+numpy
+opencv-python-headless
+mediapipe>=0.10.9
+scipy
+scikit-learn
+matplotlib
+tqdm
+imageio
+imageio-ffmpeg
+
+# Robot retargeting (MuJoCo Franka). Light enough to keep in the core set.
+mujoco>=3.1
+robot_descriptions
+mink            # differential IK on MuJoCo models
+
+# --- Optional heavy backends (install on demand, see README) ---
+# Language description (VLM):
+#   pip install "transformers>=4.49" accelerate qwen-vl-utils \
+#       torch torchvision --index-url https://download.pytorch.org/whl/cu121
+# Hand mesh (HaMeR / MANO): see docs/MESH.md
