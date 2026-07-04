@@ -1,0 +1,76 @@
+{
+  "per_video": [
+    {
+      "video": "short1",
+      "duration_s": 10.0,
+      "valid_activities": 1,
+      "hand_coverage": 1.0,
+      "seg_stability_iou@halffps": 1.0,
+      "caption_grounded_frac": 1.0,
+      "caption_object_frac": 1.0,
+      "retarget_err_mm": 0.45,
+      "retarget_shape_similarity": 0.982,
+      "ego_stabilized": "0/1",
+      "ego_jitter_reduction": 0.0
+    },
+    {
+      "video": "short2",
+      "duration_s": 15.43,
+      "valid_activities": 1,
+      "hand_coverage": 1.0,
+      "seg_stability_iou@halffps": 1.0,
+      "caption_grounded_frac": 1.0,
+      "caption_object_frac": 1.0,
+      "retarget_err_mm": 2.19,
+      "retarget_shape_similarity": 0.93,
+      "ego_stabilized": "0/1",
+      "ego_jitter_reduction": 0.0
+    },
+    {
+      "video": "long1",
+      "duration_s": 300.0,
+      "valid_activities": 30,
+      "hand_coverage": 0.862,
+      "seg_stability_iou@halffps": 0.993,
+      "caption_grounded_frac": 1.0,
+      "caption_object_frac": 1.0,
+      "retarget_err_mm": null,
+      "retarget_shape_similarity": null,
+      "ego_stabilized": "17/30",
+      "ego_jitter_reduction": 0.206
+    },
+    {
+      "video": "long2",
+      "duration_s": 300.0,
+      "valid_activities": 8,
+      "hand_coverage": 0.978,
+      "seg_stability_iou@halffps": 0.999,
+      "caption_grounded_frac": 0.875,
+      "caption_object_frac": 0.875,
+      "retarget_err_mm": null,
+      "retarget_shape_similarity": null,
+      "ego_stabilized": "1/8",
+      "ego_jitter_reduction": 0.163
+    },
+    {
+      "video": "long3",
+      "duration_s": 300.02,
+      "valid_activities": 20,
+      "hand_coverage": 0.893,
+      "seg_stability_iou@halffps": 0.997,
+      "caption_grounded_frac": 1.0,
+      "caption_object_frac": 0.9,
+      "retarget_err_mm": null,
+      "retarget_shape_similarity": null,
+      "ego_stabilized": "12/20",
+      "ego_jitter_reduction": 0.159
+    }
+  ],
+  "aggregate": {
+    "mean_seg_stability_iou": 0.998,
+    "mean_hand_coverage": 0.947,
+    "mean_caption_grounded_frac": 0.975,
+    "mean_retarget_err_mm": 1.32,
+    "mean_retarget_shape_similarity": 0.956
+  }
+}
